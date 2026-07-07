@@ -1,0 +1,101 @@
+movie_id,title,release_year,genre,runtime_minutes,country,average_rating,num_votes,budget_million,revenue_million,content_rating
+M001,The Golden Meridian,2021,Action,101,UK,8.6,14187,62.3,62.0,NC-17
+M002,The Wandering Voyage,2012,Horror,111,USA,6.4,1345,86.7,255.0,G
+M003,Empire in the Empire,2015,Thriller,108,USA,5.6,27303,35.5,62.5,NC-17
+M004,The Distant Verdict,2020,Sci-Fi,124,USA,4.5,16089,57.0,2.1,NC-17
+M005,Voyage in the Voyage,2015,Drama,115,South Korea,8.5,7969,127.2,259.0,R
+M006,The Broken Carousel,1999,Documentary,103,France,4.5,"12,500",88.0,133.5,G
+M007,Verdict in the Compass,1986,Documentary,135,UK,5.4,1524,67.4,53.3,NC-17
+M008,The Last Garden,2023,Documentary,85,Germany,10.4,103641,116.6,191.1,PG-13
+M009,Signal and the Tide,1995,Drama,108,Japan,7.5,29792,15.9,4.6,G
+M010,Vault Beyond the Lantern,2026,Animation,120,South Korea,4.1,310915,56.8,77.6,NC-17
+M011,Broken Vault,2006,Drama,117,Canada,8.9,15598,56.1,107.4,PG
+M012,Velvet Voyage,2022,SciFi,80,Australia,6.0,27164,42.2,159.1,NC-17
+M013,Endless Lantern,2024,Romance,120 min,Spain,5.9,11820,114.0,178.2,R
+M014,Signal of the Empire,1997,Animation,85,UK,5.2,3271,34.0,15.2,G
+M015,Quiet Verdict,2016,Fantasy,105,India,8.3,15754,103.5,435.2,PG-13
+M016,Midnight Compass,2028,Animation,119,Canada,6.1,37585,38.3,14.9,PG
+M017,Garden of the Cathedral,1998,Drama,131,Japan,7.3,24101,9.1,16.6,R
+M018,The Pale Empire,1990,Animation,105,Germany,5.6,82295,107.2,325.6,NC-17
+M019,The Golden Ashes,2015,Sci-Fi,126,Germany,7.1,13332,43.0,49.7,PG-13
+M020,Meridian in the Machine,1985,Drama,161,France,6.3,45300,32.3,46.5,PG
+M021,Horizon Beyond the Carousel,1991,Sci-Fi,120,South Korea,5.3,23313,13.7,38.1,G
+M022,The Scarlet Compass,2019,Adventure,143,Canada,5.7,16840,114.7,167.3,PG
+M023,Vault Under the Verdict,2023,Crime,118,USA,0.5,58790,68.6,25.6,R
+M024,Midnight Prophecy,2005,Thriller,112,Germany,6.6,7526,20.1,91.4,R
+M025,The Electric Meridian,1983,Horror,93,UK,5.9,32796,51.2,102.1,PG
+M026,Harbor and the Foundry,1983,Comedy,122,USA,7.4,22382,84.6,211.3,NC-17
+M027,The Broken Compass,2019,Action,104,UK,5.6,6642,54.4,32.1,PG
+M028,Machine Without a Circuit,2002,Adventure,113,Canada,4.0,2256,34.1,89.4,R
+M029,The Pale Signal,2010,Animation,122,South Korea,5.5,6553,1.1,0.4,G
+M030,The Lonesome Lantern,1996,Animation,105,France,5.7,4418,34.8,1.8,NC-17
+M031,The Restless Compass,1989,Crime,72,,6.4,10384,73.9,268.2,G
+M032,Wild Circuit,2013,Romance,77,France,8.6,38846,94.3,327.5,PG-13
+M033,Scarlet Prophecy,2012,Romance,121,Japan,5.2,180806,15.9,44.0,NC-17
+M034,Last Orchard,2005,Crime,320,Japan,7.8,30416,3.2,3.1,PG
+M035,Compass Without a Horizon,1981,Sci-Fi,116,India,5.3,11961,84.2,66.0,PG-13
+M036,The Fading Compass,2008,Crime,133,Canada,6.2,29492,9.0,27.3,PG-13
+M037,The Broken Orchard,2010,Horror,120,Canada,5.8,20552,94.8,214.5,PG
+M038,Foundry of the Garden,2021,Romance,81,UK,4.0,37383,35.7,131.8,G
+M039,Wild Cathedral,2010,Drama,95,Germany,6.8,61001,13.7,10.6,PG-13
+M040,The Lonesome Meridian,2009,Thriller,69,UK,9.1,32764,83.6,192.8,PG
+M041,The Golden Horizon,1989,Science Fiction,134,India,4.2,1975,9.7,15.5,PG
+M042,Foundry Beyond the Mirage,2002,Drama,118,Australia,7.4,41767,28.3,52.6,NC-17
+M043,The Silent Threshold,2021,Comedy,105,Australia,4.9,30849,34.0,94.0,PG
+M044,Cathedral in the Horizon,1996,Horror,98,South Korea,5.7,14312,38.2,111.9,NC-17
+M045,The Wandering Lantern,1996,Documentary,150,Germany,6.6,10025,36.9,23.8,PG
+M046,The Lonesome Compass,2009,Fantasy,127,Spain,6.4,4939,44.0,136.7,NC-17
+M047,Vault in the Prophecy,1989,Documentary,100,Australia,6.2,52373,49.9,132.5,G
+M048,Frozen Foundry,1980,Drama,137,France,7.9,8416,25.0,62.5,PG
+M049,Threshold of the Prophecy,1983,Romance,70,Australia,6.2,79858,-5,146.5,NC-17
+M050,Harbor Under the Voyage,1995,Horror,140,South Korea,4.9,6063,41.7,5.8,G
+M051,Restless Signal,2015,Action,106,UK,6.2,10506,63.5,138.7,R
+M052,The Restless Foundry,2012,Horror,101,South Korea,7.7,3512,45.2,134.7,R
+M053,Garden Under the Orchard,2024,Documentary,129,South Korea,8.0,1328,61.1,253.2,NC-17
+M054,Last Signal,1988,Thriller,100,UK,6.5,20795,25.9,77.6,R
+M055,Empire Without a Orchard,2007,Comedy,142,Japan,6.4,27084,17.0,50.1,PG-13
+M056,Golden Anthem,2021,comedy,99,Canada,7.6,7560,48.2,162.2,PG
+M057,The Golden Signal,1994,Crime,65,UK,5.6,1322,37.1,117.4,R
+M058,Frozen Mirage,1994,Drama,122,Germany,6.3,3058,9.7,32.4,NC-17
+M059,Ashes in the Compass,2000,Comedy,111,Canada,7.0,80612,8.0,12.1,G
+M060,The Iron Signal,2025,Action,152,Germany,7.7,13718,113.2,142.2,PG-13
+M015,Tide Under the Empire,1987,Horror,108,UK,6.8,1645,56.3,191.7,G
+M062,The Crimson Requiem,1997,Drama,110,Germany,6.2,94110,6.0,0.0,PG-13
+M063,Prophecy Under the Carousel,2011,Crime,85,Canada,5.5,88174,58.4,52.0,G
+M064,The Wild Requiem,2007,Comedy,174,South Korea,5.6,5886,15.5,39.2,G
+M065,Circuit of the Foundry,1994,Comedy,116,South Korea,7.2,3944,2.4,7.0,G
+M066,Lantern Under the Ashes,1997,Adventure,75,France,6.3,69030,77.0,135.7,G
+M067,Orchard of the Requiem,1996,Action,117,France,6.1,5306,9.9,25.3,PG
+M068,Electric Tide,2013,Horror,120,South Korea,4.5,1976,42.0,80.2,R
+M069,Requiem and the Compass,1981,Sci-Fi,88,USA,8.7,2042,20.2,10.6,G
+M070,Vault Beyond the Lantern,1992,Documentary,121,India,5.6,39570,112.4,120.1,PG
+M071,Broken Mirage,2021,Thriller,155,India,9.6,10247,47.7,94.6,NC-17
+M072,Savage Vault,1999,Crime,61,Japan,6.5,15014,38.0,38.0,PG
+M073,The Wild Threshold,2020,Drama,134,Germany,7.2,6963,55.2,65.3,PG-13
+M074,Golden Horizon,1984,Fantasy,113,South Korea,5.4,27999,23.5,23.5,R
+M075,The Hollow Mirage,2004,Documentary,76,South Korea,7.2,16047,117.2,243.4,NC-17
+M076,The Quiet Voyage,2009,Drama,79,France,4.9,68978,45.3,129.4,PG-13
+M077,Circuit and the Lantern,2015,Romance,110,Japan,7.6,8872,8.1,17.9,G
+M078,Quiet Cathedral,2002,Drama,110,USA,4.4,10652,62.1,119.4,PG-13
+M079,The Pale Circuit,2012,Fantasy,129,Japan,6.6,4069,34.5,5.2,PG
+M080,Horizon of the Circuit,1985,Drama,112,Germany,7.7,26722,107.7,388.9,NC-17
+M081,The Silent Tide,1999,Fantasy,129,Japan,,2000,63.4,,G
+M082,Vault in the Mirage,2025,Adventure,141,Germany,4.3,5185,73.3,110.8,PG-13
+M083,Pale Machine,1998,Crime,140,Spain,7.7,4379,17.2,33.0,PG
+M084,The Wild Vault,2020,Thriller,103,Australia,7.5,5859,65.5,115.7,PG
+M085,Restless Carousel,1981,Fantasy,81,Spain,5.5,20385,16.6,8.9,PG
+M086,The Crimson Machine,2020,Romance,79,UK,5.9,13316,18.7,29.4,R
+M087,Scarlet Voyage,2020,Action,132,Australia,5.5,11671,67.0,185.7,PG
+M088,Horizon Beyond the Empire,2012,Documentary,124,UK,5.4,21980,58.5,90.2,NC-17
+M089,The Lonesome Garden,1975,Comedy,129,South Korea,5.8,283636,12.8,36.5,PG
+M090,Iron Garden,2004,Comedy,129,India,5.9,24877,88.4,160.2,PG-13
+M091,Fading Verdict,2021,Horror,90,UK,5.6,11685,17.0,20.4,NC-17
+M092,The Burning Verdict,2024,Sci-Fi,153,Spain,7.3,456,33.6,85.2,NC-17
+M093,The Pale Voyage,2011,Sci-Fi,104,UK,6.4,2208,8.3,25.9,PG
+M094,Tide Without a Vault,1998,Animation,114,India,7.8,4343,49.8,87.8,R
+M095,Scarlet Cathedral,1999,Comedy,114,India,7.1,5794,53.6,24.1,G
+M096,The Hollow Vault,2008,Sci-Fi,138,Germany,7.5,N/A,62.8,44.7,PG
+M097,Last Empire,2017,Comedy,131,France,7.8,9879,85.8,128.4,NC-17
+M098,The Hidden Machine,2018,Fantasy,99,Australia,5.6,11168,33.1,76.7,PG-13
+M099,Wild Compass,1994,Animation,128,India,5.6,55990,26.2,2.7,R
+M100,The Silent Garden,2023,Animation,137,Germany,7.3,10830,7.5,18.6,PG-13

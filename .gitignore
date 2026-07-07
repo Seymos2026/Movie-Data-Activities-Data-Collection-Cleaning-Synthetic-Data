@@ -1,0 +1,28 @@
+# Raw IMDb data (large — downloaded by the notebook on demand)
+*.tsv.gz
+*.tsv
+title.basics*
+title.ratings*
+basics_movies*
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Build / temp
+*.tmp
+*.log
+*.pdf
+node_modules/
+package-lock.json
+package.json
